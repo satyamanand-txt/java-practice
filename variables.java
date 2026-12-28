@@ -7,6 +7,10 @@
  *  4. Type casting (double se int)
  *  5. long (int overflow se bachna)
  *  6. final variable
+ *  7. post increment
+ *  8. pre increment
+ * 9 compound assignment
+ * 
  */
 public class variables {
     public static void main(String[] args) {
@@ -70,6 +74,14 @@ public class variables {
    System.out.println(total);
    total %=2;
    System.out.println(total);
-   
+
+
+
+
+
+//    revision done 
+
+
+
 }
 }
