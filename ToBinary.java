@@ -8,7 +8,7 @@ public class ToBinary {
         System.out.print("enter number:");
         int n = Tc.nextInt();
         String result = "";
- 
+     
         while(n > 0 ) {
             int rem = n % 2; //remainder
             result = rem + result; //
